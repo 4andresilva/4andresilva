@@ -17,7 +17,7 @@
 
 <img src="./assets/h-sobre.svg" alt="02 Sobre" width="100%">
 
-<img src="./assets/sobre.svg" alt="Desenvolvedor de sistemas no Rio de Janeiro, com quase 5 anos colocando e mantendo em produção aplicações que não podem parar: autenticação centralizada, gestão de ativos, integrações entre sistemas e suporte a legados. Hoje também atendo projetos pela ZLO Consultoria em TI. Como trabalho: do banco ao deploy, ponta a ponta; código documentado e versionado; suporte depois da entrega." width="100%">
+<img src="./assets/sobre.svg" alt="Desenvolvedor de sistemas no Rio de Janeiro, com quase 5 anos colocando e mantendo em produção aplicações que não podem parar: autenticação centralizada, gestão de ativos, integrações entre sistemas e suporte a legados. Hoje também atendo projetos como profissional independente. Como trabalho: do banco ao deploy, ponta a ponta; código documentado e versionado; suporte depois da entrega." width="100%">
 
 <img src="./assets/h-solucoes.svg" alt="03 Soluções" width="100%">
 
